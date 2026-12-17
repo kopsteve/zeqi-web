@@ -1,0 +1,19 @@
+# 运行时数据（简历、Cookie、AI Key、数据库、浏览器 Profile），绝不能提交
+data/
+
+# 脱敏模板库与下载压缩包（体积大，可从 Release 重新获取）
+template/*.db
+template/*.zip
+
+# 项目内便携 JDK
+runtime/
+
+# 自动克隆的上游 ZeQi 源码
+.zeqi-src/
+
+# 本地环境覆盖
+.env
+
+# 日志
+*.log
+logs/
